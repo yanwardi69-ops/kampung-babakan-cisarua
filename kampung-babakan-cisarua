@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Resmi Kampung Babakan Cisarua</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #1e88e5, #43a047);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    nav {
+      background: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      background: #1e88e5;
+      color: white;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #1e88e5;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>  <header>
+    <h1>Website Resmi Kampung Babakan Cisarua</h1>
+    <p>Informasi Warga | UMKM | Kegiatan Kampung</p>
+  </header>  <nav>
+    <ul>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#informasi">Informasi Warga</a></li>
+      <li><a href="#umkm">UMKM</a></li>
+      <li><a href="#kegiatan">Kegiatan</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>  <section id="profil">
+    <div class="card">
+      <h2>Profil Kampung</h2>
+      <p>Kampung Babakan Cisarua merupakan kampung yang menjunjung tinggi nilai kebersamaan, gotong royong, dan kemandirian warga.</p>
+    </div>
+  </section>  <section id="informasi">
+    <div class="card">
+      <h2>Informasi Warga</h2>
+      <ul>
+        <li>Pengumuman kegiatan warga</li>
+        <li>Jadwal kerja bakti</li>
+        <li>Informasi administrasi kampung</li>
+      </ul>
+    </div>
+  </section>  <section id="umkm">
+    <div class="card">
+      <h2>UMKM Kampung</h2>
+      <p>Daftar UMKM warga Kampung Babakan Cisarua:</p>
+      <ul>
+        <li>Usaha Makanan & Minuman</li>
+        <li>Kerajinan Tangan</li>
+        <li>Jasa dan Perdagangan</li>
+      </ul>
+    </div>
+  </section>  <section id="kegiatan">
+    <div class="card">
+      <h2>Kegiatan Kampung</h2>
+      <p>Berbagai kegiatan rutin dan acara kampung seperti peringatan hari besar, gotong royong, dan kegiatan sosial.</p>
+    </div>
+  </section>  <section id="kontak">
+    <div class="card">
+      <h2>Kontak</h2>
+      <p>Alamat: Kampung Babakan Cisarua RW 03 / RT 13</p>
+      <p>Email: -</p>
+      <p>Telepon: -</p>
+    </div>
+  </section>  <footer>
+    <p>© 2026 Kampung Babakan Cisarua. All Rights Reserved.</p>
+  </footer></body>
+</html>
